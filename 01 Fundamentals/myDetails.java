@@ -23,14 +23,23 @@ class myDetails{
         System.out.print("Enter Your Age: ");
         int age = sc.nextInt();
 
+        System.out.print("Enter Your Section: ");
+        char section = sc.next().charAt(0);
 
+        System.out.print("Enter Your Course: ");
+        String course = sc.next();
 
         // Print my detalis -
         System.out.println("\nMy Details Are:");
         System.out.println(name);
         System.out.println(role);
         System.out.println(age);
+        System.out.println(section);
+        System.out.println(course);
+
     }
 }
+
+
 
 

@@ -1,16 +1,16 @@
 import java.util.Scanner;
 public class calculator {
     public static void main(String args[]){
-        Scanner sc = new Scanner(System.in);
+        Scanner Sc = new Scanner(System.in);
 
         // input first number from the user -
         System.out.print("Enter first number: ");
-        int number1 = sc.nextInt();
+        int number1 = Sc.nextInt();
 
 
         // input second number from the user -
         System.out.print("Enter second number: ");
-        int number2 = sc.nextInt();
+        int number2 = Sc.nextInt();
 
         // print additions of this two number -
         int sum = number1 + number2;
